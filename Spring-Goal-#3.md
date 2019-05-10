@@ -1,3 +1,5 @@
 Create a working menu system that is more attractive than the previous one
 
-Sydney created the menu and implemented it, mapping all of the animations and character models to the different buttons
+Cydney created the menu and implemented it, mapping all of the animations and character models to the different buttons
+
+![](https://github.com/brianpk/Capstone-Bryan-Update/blob/master/Sprint%20goal%203.JPG)
